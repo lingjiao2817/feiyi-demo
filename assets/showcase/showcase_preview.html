@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>非遗数承 · 演示素材总览</title>
+<style>
+  :root{
+    --fy-red:#c8102e; --fy-red-dark:#a00c24; --fy-red-soft:#fdecef;
+    --fy-ink:#2b2320; --fy-ink2:#6b615c; --fy-line:#efe6dc; --fy-bg:#fdf8f2;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; padding:28px 20px 60px; background:var(--fy-bg); color:var(--fy-ink);
+    font-family:"Microsoft YaHei","PingFang SC",sans-serif; line-height:1.65;
+  }
+  .wrap{max-width:1100px; margin:0 auto;}
+  h1{
+    font-size:24px; margin:0 0 6px; padding-left:14px; position:relative; color:var(--fy-red);
+  }
+  h1::before{
+    content:""; position:absolute; left:0; top:.2em; width:5px; height:1em;
+    background:var(--fy-red); border-radius:3px;
+  }
+  .sub{font-size:13px; color:var(--fy-ink2); margin:0 0 20px 14px;}
+  .warn{
+    background:#fff7e6; border:1px solid #f4e2b8; border-left:4px solid var(--fy-red);
+    border-radius:10px; padding:14px 16px; font-size:14px; margin-bottom:24px;
+  }
+  .warn b{color:var(--fy-red);}
+  .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px;}
+  .card{
+    background:#fff; border:1px solid var(--fy-line); border-radius:14px; overflow:hidden;
+    box-shadow:0 1px 2px rgba(43,35,32,.04), 0 8px 24px rgba(43,35,32,.06);
+    display:flex; flex-direction:column;
+  }
+  .card img{width:100%; display:block; background:#e8e0d6;}
+  .body{padding:14px 16px 16px;}
+  .fname{
+    font-family:Consolas,Menlo,monospace; font-size:12.5px; color:var(--fy-red);
+    background:var(--fy-red-soft); border:1px solid #f7d4da; border-radius:6px;
+    padding:2px 7px; display:inline-block; margin-bottom:8px;
+  }
+  .meta{font-size:12.5px; color:var(--fy-ink2); margin-bottom:8px;}
+  .row{font-size:13.5px; margin:6px 0;}
+  .row .k{
+    font-weight:700; color:var(--fy-ink); display:inline-block; min-width:44px;
+  }
+  .row.use .v{color:#1a6b3c;}
+  .row.care .v{color:#a35a00;}
+  .foot{
+    margin-top:28px; padding-top:16px; border-top:1px solid var(--fy-line);
+    font-size:13px; color:var(--fy-ink2);
+  }
+  .foot b{color:var(--fy-ink);}
+  @media(max-width:760px){
+    .grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>非遗数承 · 演示素材总览</h1>
+  <p class="sub">2026-11-28 · 共 4 张可用 + 1 张废弃</p>
+
+  <div class="warn">
+    <b>先说清楚：这 4 张全部是 AI 生成的概念图，不是实拍。</b><br>
+    右下角保留「AI生成」标记是有意为之 —— 非遗项目最怕的就是拿假素材冒充真实现场。
+    用在内部页面、答辩章节页可以；<b>用在对外宣传或作品集时，必须在图注里写明「AI 生成概念图」</b>，
+    否则一旦被问「这是你拍的？」，整个项目的可信度会一起塌掉。<br>
+    另外：<b>这 4 张都不能替代 <code>assets/</code> 里那 5 张动作示意图</b>。教学标准图必须用真人实拍，理由见页面底部。
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="01_performer_closeup.png" alt="舞者特写">
+      <div class="body">
+        <span class="fname">01_performer_closeup.png</span>
+        <div class="meta">1536 × 1024 横版 · 1.9 MB</div>
+        <div class="row use"><span class="k">用途</span><span class="v">作品集项目封面、答辩 PPT 标题页（左侧三分之一是空背景，直接压标题）</span></div>
+        <div class="row care"><span class="k">注意</span><span class="v">手部细节不能放大看，只能整图使用</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="02_troupe_square.png" alt="英歌队演出全景">
+      <div class="body">
+        <span class="fname">02_troupe_square.png</span>
+        <div class="meta">1536 × 1024 横版 · 2.2 MB</div>
+        <div class="row use"><span class="k">用途</span><span class="v">Demo「授法」页顶部横幅、答辩章节过渡页、讲「这个项目为什么值得做」时的背景</span></div>
+        <div class="row care"><span class="k">注意</span><span class="v">四张里最安全的一张，人物小、看不出瑕疵，可以放心用</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="03_poster_vertical.png" alt="舞者竖版海报">
+      <div class="body">
+        <span class="fname">03_poster_vertical.png</span>
+        <div class="meta">1024 × 1536 竖版 · 1.7 MB</div>
+        <div class="row use"><span class="k">用途</span><span class="v">手机端封面、竖版海报、小红书/推文头图（上半部暗区可压大标题）</span></div>
+        <div class="row care"><span class="k">注意</span><span class="v">手里的槌看着偏像刀柄 —— <b>绝不能标成「动作示范」</b>，只能当人物肖像用</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="04_inheritance.png" alt="老人与孩子">
+      <div class="body">
+        <span class="fname">04_inheritance.png</span>
+        <div class="meta">1536 × 1024 横版 · 1.9 MB</div>
+        <div class="row use"><span class="k">用途</span><span class="v">讲「传承断层」时的情感图 —— 答辩里「为什么是 AI 教学」这一段</span></div>
+        <div class="row care"><span class="k">注意</span><span class="v">这是「长辈对晚辈」的意象，<b>不是英歌舞教学场景</b>，图注别写错</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="foot">
+    <p><b>为什么动作示意图不能用 AI 生成：</b>试了一张双手握槌的特写，左手手指直接糊成一团、槌身位置错乱，已废弃在 <code>_discard/</code>。
+    内旋槌是双手各握一槌、手腕为轴、棒身全程水平的精确动作，AI 画不准就是<b>教错</b>，不是不好看的问题。
+    这 5 张（step1–4 + standard）必须等真人实拍，或者沿用现在的 PIL 线稿 —— 线稿虽然朴素，但至少角度是对的。</p>
+    <p><b>下一步建议：</b>实拍成本最低的路径是找普宁英歌的公开演出或联系传承人，拍 5 个定格：
+    预备握槌、内旋启动、水平控槌、还原定型、正面标准照。<b>拿这 5 张换掉 AI 图，Demo 的可信度立刻上一个台阶</b>，
+    也比再多生 20 张氛围图有用。</p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.streamlit/
+.venv/
+venv/
+env/
+*.log
+.DS_Store
+Thumbs.db
+
+# 早期 CSS 备份，非运行所需
+app_v1_cssbackup.py
+
+# AI 生图废弃稿（手指畸形，不可用于任何展示）
+assets/showcase/_discard/
+
+# 视频与大体积素材不入库，改用环境变量配置外部地址
+*.mp4
+*.mov
+*.zip
