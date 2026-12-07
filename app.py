@@ -17,11 +17,13 @@ import os
 import streamlit as st
 
 # ==============================
-# 素材配置（本地图片 + 可选远程视频）
-# 视频与 AI 助教链接均为外部服务，不硬编码在源码里：
-# 未配置时页面给出明确提示，不静默失败，也不会指向他人仓库。
+# 素材配置（本地图片 + 团队托管的教学视频）
+# 视频与 AI 助教均为团队自己制作、公开分享的链接：
+# 默认值写在这里，页面开箱即用；如需换链接，设置同名环境变量即可覆盖。
 # ==============================
-TEACH_VIDEO_URL = os.environ.get("TEACH_VIDEO_URL", "").strip()
+TEACH_VIDEO_URL = os.environ.get(
+    "TEACH_VIDEO_URL", "https://raw.githubusercontent.com/zx327/-/main/vidio1.mp4"
+).strip()
 STEP_IMAGES = [
     "assets/step1.png",
     "assets/step2.png",
@@ -30,8 +32,10 @@ STEP_IMAGES = [
 ]
 STANDARD_IMG = "assets/standard.png"
 
-# Dify 对话链接（侧边栏 iframe 嵌入）；未配置时不显示 AI 助教区块
-DIFY_AI_URL = os.environ.get("DIFY_AI_URL", "").strip()
+# Dify 对话链接（侧边栏 iframe 嵌入）：团队自建的 AI 助教，公开分享链接
+DIFY_AI_URL = os.environ.get(
+    "DIFY_AI_URL", "https://udify.app/chat/eCOlOS9PT3LZQiXP"
+).strip()
 
 # 五步链路
 STEPS = ["诊学", "授法", "拆解", "陪练", "验成"]
